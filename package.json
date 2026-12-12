@@ -6,13 +6,24 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "test:e2e": "playwright test"
-
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.64.1"
-  }
+    "@playwright/test": "^1.66.0"
+  },
+  "dependencies": {
+    "playwright": "^1.64.1",
+    "playwright-core": "^1.64.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZiadiSafouene/Todo-App-Deployment-Session.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZiadiSafouene/Todo-App-Deployment-Session/issues"
+  },
+  "homepage": "https://github.com/ZiadiSafouene/Todo-App-Deployment-Session#readme"
 }
