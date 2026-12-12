@@ -11,9 +11,8 @@ app = FastAPI(title="Task Tracker API")
 tasks: list[dict] = []
 
 origins = [
-    # "http://localhost:5500",
-    # "http://127.0.0.1:5500",
-    "https://task-tracker-ui-z945.onrender.com",
+    "http://localhost:5500",
+    "http://127.0.0.1:5500",
 ]
 
 frontend_origin = os.getenv("FRONTEND_ORIGIN")
